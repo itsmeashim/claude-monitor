@@ -1,0 +1,6 @@
+.venv/
+server.log
+.env
+.env.prod
+__pycache__/
+*.pyc
